@@ -16,6 +16,8 @@
 | **[Workspace Search & Replace](Workspace-Search-and-Replace)** | Global text and regex search, multi-file replace, glob filters (`Ctrl+Shift+F`) |
 | **[PDF & Binary Viewer](PDF-and-Binary-Viewer)** | Native WebView2 PDF reader with zoom & text selection, media previews |
 | **[REA AI Agent](REA-AI-Agent)** | Autonomous sidecar agent, Cursor Composer integration, audio SFX feedback |
+| **[Fahh Local Agent](Fahh-Local-Agent)** | FIFO prompt queueing, real-time mid-turn steering (`Ctrl+Enter`), syntax-highlighted code block copying & Monaco caret insertion |
+| **[Auto-Save & Workspaces](Auto-Save-and-Workspaces)** | Debounced background disk saving (1000ms), window blur persistence, and portable `.fahh-workspace` configurations |
 
 ---
 

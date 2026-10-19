@@ -9,6 +9,8 @@
 - **[File Icon Themes & Open VSX](Icon-Themes-and-Open-VSX)**
 - **[PDF & Binary Viewer](PDF-and-Binary-Viewer)**
 - **[REA AI Agent](REA-AI-Agent)**
+- **[Fahh Local Agent (Queue & Steer)](Fahh-Local-Agent)**
+- **[Auto-Save & Workspaces](Auto-Save-and-Workspaces)**
 
 ---
 
