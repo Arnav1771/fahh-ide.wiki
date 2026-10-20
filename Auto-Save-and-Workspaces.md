@@ -29,7 +29,7 @@ Navigate to **File > Save Workspace As...** or run `Save Workspace As…` in the
 
 ```json
 {
-  "fahh": "0.6.2",
+  "fahh": "0.6.3",
   "name": "my-project",
   "root": "C:/dev/my-project",
   "folders": [{ "path": "C:/dev/my-project", "name": "my-project" }],
