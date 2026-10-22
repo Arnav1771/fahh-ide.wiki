@@ -1,6 +1,6 @@
 # Welcome to the Fahh Editor Wiki
 
-**Fahh Editor** (`v0.6.3`) is a next-generation AI-native desktop IDE built with **Tauri 2 (Rust)**, **React 18**, **TypeScript**, **Monaco Editor**, and **Tailwind CSS**. It combines the productivity of linear modern code editors (like VS Code and Cursor) with an infinite 2D **CATE Spatial Canvas** and autonomous AI agent sidecars.
+**Fahh Editor** (`v0.6.4`) is a next-generation AI-native desktop IDE built with **Tauri 2 (Rust)**, **React 18**, **TypeScript**, **Monaco Editor**, and **Tailwind CSS**. It combines the productivity of linear modern code editors (like VS Code and Cursor) with an infinite 2D **CATE Spatial Canvas** and autonomous AI agent sidecars.
 
 ---
 
@@ -10,14 +10,12 @@
 |---|---|
 | **[CATE Spatial Canvas](CATE-Spatial-Canvas)** | Infinite 2D zooming canvas, Monaco editor nodes, dynamic font scaling, 1:1 crisp focus (`Alt+1`) |
 | **[VS Code Multi-Terminal](VS-Code-Multi-Terminal)** | Multi-session terminal tabs, side-by-side split panes (`Ctrl+\`), shell selector |
-| **[File Icon Themes & Open VSX](Icon-Themes-and-Open-VSX)** | Material Icon Theme, Seti UI, Catppuccin Pastel, dynamic folder icons & auto-activation |
+| **[File Icon Themes & Open VSX](Icon-Themes-and-Open-VSX)** | Material, Fahh Colour and Minimal icon themes; how file and folder icons are chosen |
 | **[Native Titlebar & Menus](Native-Titlebar-and-Menus)** | Seamless borderless titlebar, client-side window controls, VS Code menu bar |
 | **[Multi-Window Architecture](Multi-Window-Architecture)** | $N$-window concurrency, isolated state stores, smart instance de-duplication (`Ctrl+Shift+N`) |
 | **[Workspace Search & Replace](Workspace-Search-and-Replace)** | Global text and regex search, multi-file replace, glob filters (`Ctrl+Shift+F`) |
 | **[PDF & Binary Viewer](PDF-and-Binary-Viewer)** | Native WebView2 PDF reader with zoom & text selection, media previews |
-| **[REA AI Agent](REA-AI-Agent)** | Autonomous sidecar agent, Cursor Composer integration, audio SFX feedback |
-| **[Fahh Local Agent](Fahh-Local-Agent)** | FIFO prompt queueing, real-time mid-turn steering (`Ctrl+Enter`), syntax-highlighted code block copying & Monaco caret insertion |
-| **[Auto-Save & Workspaces](Auto-Save-and-Workspaces)** | Debounced background disk saving (1000ms), window blur persistence, and portable `.fahh-workspace` configurations |
+| **[Fahh Local Agent](Fahh-Local-Agent)** | The in-editor coding agent: Ask / Auto-edit / Plan modes, approvals, `@` mentions |
 
 ---
 
@@ -44,10 +42,10 @@
 ## Installation & Running
 
 ### Desktop Application
-Download the latest installers from [GitHub Releases](https://github.com/Arnav1771/fahh-ide/releases/tag/v0.6.3):
-- Windows: `Fahh.Editor_0.6.3_x64-setup.exe` or `.msi`
-- macOS: `Fahh.Editor_0.6.3_aarch64.dmg` / `x64.dmg`
-- Linux: `Fahh.Editor_0.6.3_amd64.AppImage` / `.deb` / `.rpm`
+Download the latest installers from [GitHub Releases](https://github.com/Arnav1771/fahh-ide/releases/tag/v0.6.4):
+- Windows: `Fahh.Editor_0.6.4_x64-setup.exe` or `.msi`
+- macOS: `Fahh.Editor_0.6.4_aarch64.dmg` / `x64.dmg`
+- Linux: `Fahh.Editor_0.6.4_amd64.AppImage` / `.deb` / `.rpm`
 
 ### Developer Quickstart
 ```bash
