@@ -80,3 +80,15 @@ Earlier versions had a "REA" analysis panel and a Cursor-style Composer (`Ctrl+I
 ## Prompt history
 
 In the Fahh Local box, **Up** (with the cursor at the start) brings back your earlier prompts in this session, and **Down** goes forward again to an empty box.
+
+## Skills
+
+A skill is a folder with a `SKILL.md`: frontmatter (`name`, `description`), then the instructions. Fahh Local, Fahh Editor and Fahh Familiar read skills from `~/.claude/skills`, `~/.fahh/skills`, `<project>/.claude/skills` and `<project>/.fahh/skills`, as `<name>/SKILL.md`; a later folder wins.
+
+- Only names and descriptions go into the system prompt. The agent loads a skill's body with the read-only `use_skill` tool when the task matches.
+- `/skill-name some task` runs one skill. Saying "use required skills" in a message lets the agent pick the ones that apply and say which.
+- `/skills` lists the skills with their source and any folders that were skipped (bad frontmatter, no description, too large).
+- A skill is text, not code: whatever it makes the agent do still goes through the normal approvals.
+- A project skill that replaces one of your own with the same name is always reported by `/skills` and marked `(project)`. Control characters in skill names and descriptions are replaced, and at most 500 skill folders are read per source.
+
+Available from Fahh Editor 0.9.2.
